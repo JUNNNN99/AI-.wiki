@@ -31,3 +31,28 @@ for i in range(1, 11):
     total += i 
 # 결과 출력 
 print("1부터 10까지의 합:", total)
+
+#### Gemini
+```python  
+# 합계를 저장할 변수를 0으로 초기화합니다.
+total = 0 
+# range(1, 11)은 1부터 10까지의 숫자 범위를 만듭니다.
+for i in range(1, 11): 
+    # 반복문이 실행될 때마다 i의 값이 total에 더해집니다. 
+    total = total + i 
+# 최종 결과값을 화면에 출력합니다. 
+print("1부터 10까지의 합은:", total)
+
+#### Claude
+```python  
+# 1부터 10까지의 합을 구하는 프로그램 
+
+# 방법 1: for 반복문 사용 (가장 기초적) 
+total = 0 
+for number in range(1, 11): 
+    total = total + number 
+print(f"최종 결과: {total}") 
+
+# 방법 2: sum() 함수 사용 (간단한 방법) 
+result = sum(range(1, 11)) 
+print(f"1부터 10까지의 합: {result}")
