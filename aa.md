@@ -29,5 +29,5 @@ for i in range(1, 11):
     # 현재 숫자 i를 total에 더함 total += i 
 # 결과 출력 
 print("1부터 10까지의 합:", total)
----
+```
 #### GPT
