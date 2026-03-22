@@ -14,3 +14,48 @@
 | **짧고 명확한 것** | **GPT** | 핵심 기술(규칙 기반, 머신러닝·딥러닝, 생성형 AI) 위주로 군더더기 없이 진화 과정을 압축하여 전달함. |
 | **이해하기 쉬운 것** | **Gemini** | 'AI 겨울'과 같은 비유적 표현을 사용하고, 초기 단계부터 현재의 창의적 영역 확장까지 서술 방식이 흐름에 따라 매끄럽게 연결됨. |
 | **가장 자세한 것** | **Claude** | 다트머스 컨퍼런스, 전문가 시스템, IBM 왓슨, 알파고 등 구체적인 역사적 사건과 연도를 가장 상세하게 나열함. |
+
+## Activity2 테스트2 코딩능력 - 1~10 더하는 프로그램(Python)
+
+### 1. 모델별 원문 코드 및 주석
+
+#### GPT
+```python
+# 1부터 10까지의 합을 저장할 변수 (처음에는 0으로 시작) total = 0 
+# 1부터 10까지 반복하는 반복문 (range(1, 11)은 1~10까지를 의미) 
+for i in range(1, 11): 
+    # 현재 숫자 i를 total에 더함 total += i 
+# 결과 출력 
+print("1부터 10까지의 합:", total)
+
+# 합계를 저장할 변수를 0으로 초기화합니다. total = 0 
+# range(1, 11)은 1부터 10까지의 숫자 범위를 만듭니다. (11은 포함되지 않음) 
+for i in range(1, 11): 
+    # 반복문이 실행될 때마다 i의 값이 total에 더해집니다. 
+    total = total + i # 위 코드는 total += i 로 더 짧게 쓸 수 있습니다. 
+# 최종 결과값을 화면에 출력합니다. 
+print("1부터 10까지의 합은:", total)
+
+# 1부터 10까지의 합을 구하는 프로그램 
+
+# 방법 1: for 반복문 사용 (가장 기초적) 
+total = 0 
+for number in range(1, 11): 
+    total = total + number 
+print(f"최종 결과: {total}\n") 
+
+# 방법 2: sum() 함수 사용 (간단한 방법) 
+result = sum(range(1, 11)) 
+print(f"1부터 10까지의 합: {result}\n") 
+
+# 방법 3: while 반복문 사용 
+total2 = 0 
+number = 1 
+while number <= 10: 
+    total2 = total2 + number 
+    number = number + 1 
+print(f"1부터 10까지의 합: {total2}\n") 
+
+# 방법 4: 수학 공식 사용 (가장 빠른 방법) 
+formula_result = 10 * (10 + 1) // 2 
+print(f"공식을 이용한 결과: {formula_result}")
