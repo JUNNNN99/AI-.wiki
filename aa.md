@@ -91,7 +91,6 @@ print(f"공식을 이용한 결과: {formula_result}")
 
 ### 1. 분석 대상 이미지
 ![c1d3cc1893e843268925d94948432fe4](https://github.com/user-attachments/assets/7f81094e-e712-45e8-b79c-04b3ca5ed1a6)
-# Activity2: AI 모델별 역량 비교 테스트 분석
 
 ### 2. 각 모델별 이미지 분석 원문
 
