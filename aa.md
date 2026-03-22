@@ -17,44 +17,17 @@
 
 ---
 
-## [테스트 2] 코딩 능력 - 1~10 더하는 프로그램(Python)
+## Activity2 테스트2 코딩능력 - 1~10 더하는 프로그램(Python)
 
 ### 1. 모델별 원문 코드 및 주석
 
 #### GPT
-# 1부터 10까지의 합을 저장할 변수 (처음에는 0으로 시작)
-total = 0 
-
-# 1부터 10까지 반복하는 반복문 (range(1, 11)은 1~10까지를 의미)
+```python
+# 1부터 10까지의 합을 저장할 변수 (처음에는 0으로 시작) total = 0 
+# 1부터 10까지 반복하는 반복문 (range(1, 11)은 1~10까지를 의미) 
 for i in range(1, 11): 
-    # 현재 숫자 i를 total에 더함
-    total += i 
-
+    # 현재 숫자 i를 total에 더함 total += i 
 # 결과 출력 
 print("1부터 10까지의 합:", total)
-
-#### Gemini
-# 합계를 저장할 변수를 0으로 초기화합니다.
-total = 0 
-
-# range(1, 11)은 1부터 10까지의 숫자 범위를 만듭니다. (11은 포함되지 않음)
-for i in range(1, 11): 
-    # 반복문이 실행될 때마다 i의 값이 total에 더해집니다. 
-    total = total + i 
-    # 위 코드는 total += i 로 더 짧게 쓸 수 있습니다. 
-
-# 최종 결과값을 화면에 출력합니다. 
-print("1부터 10까지의 합은:", total)
-
-#### Claude
-# 1부터 10까지의 합을 구하는 프로그램 
-
-# 방법 1: for 반복문 사용 (가장 기초적) 
-total = 0 
-for number in range(1, 11): 
-    total = total + number 
-print(f"최종 결과: {total}\n") 
-
-# 방법 2: sum() 함수 사용 (간단한 방법) 
-result = sum(range(1, 11)) 
-print(f"1부터 10까지의 합: {result}\n")
+---
+Gemini
