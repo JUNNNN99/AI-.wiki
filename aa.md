@@ -63,7 +63,8 @@ print(f"1부터 10까지의 합: {total2}\n")
 # 방법 4: 수학 공식 사용 (가장 빠른 방법) 
 formula_result = 10 * (10 + 1) // 2 
 print(f"공식을 이용한 결과: {formula_result}")
-'''
+
+---
 
 2. AI 모델별 코딩 스타일 비교 분석
 <html>
