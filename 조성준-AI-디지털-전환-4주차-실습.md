@@ -43,7 +43,7 @@
 <img width="596" height="759" alt="잘못 통계" src="https://github.com/user-attachments/assets/b06085ba-e731-4596-9715-212a60676535" />
 
 삼성전자 청소노동자의 식사메뉴 통계를 물어봄.
-결론은 통계를 내리기 불가능하다 밝힘. 왜 통계를 내지 못하는 가에 대한 구조적 이유도 제공함.
+결론은 통계를 내리기 불가능하다 밝힘. 왜 통계를 내지 못하는 이유에 대한 구조적 문제점도 제공함.
 
 ### 삼성전자 2025년 연봉 묻기
 <img width="620" height="805" alt="통계1" src="https://github.com/user-attachments/assets/83e577dc-7db0-4f16-bc48-14c431305c51" />
