@@ -24,32 +24,6 @@
 
 # [실습2] ChatGPT 환각테스트
 
-## 존재하지 않는 책제목으로 독후감 요청# [실습1] 토큰화(Tokenization)체험
-
-## 한글과 영어 입력
-<img width="707" height="597" alt="한글" src="https://github.com/user-attachments/assets/f10d6ff4-1722-471d-ad47-9f548ad4b4f6" />
-<img width="701" height="594" alt="영어" src="https://github.com/user-attachments/assets/8d7a1761-bab0-4695-9b83-2879f248a894" />
-
-한글이 영어보다 토큰을 더 많이 사용.
-
-## 이모지
-<img width="694" height="595" alt="이모지" src="https://github.com/user-attachments/assets/b0937844-a36e-4495-ab3a-135abfaa3bb4" />
-
-이모지 1개당 토큰 1개 사용.
-
-## 숫자
-<img width="702" height="594" alt="숫자" src="https://github.com/user-attachments/assets/6e21f68f-bfa9-4810-abaf-1e34a2887679" />
-
-숫자 3개당 토큰이 사용. 
-
-## 특수문자
-<img width="699" height="594" alt="특수문자" src="https://github.com/user-attachments/assets/e3585ffc-1996-43d0-b4a6-b5d4f8d808aa" />
-
-특수문자1개당 토큰 1개사용.
-같은종류의 특수문자가 2개씩 묶여있을땐 2개당 토큰 1개사용. 
-
-# [실습2] ChatGPT 환각테스트
-
 ## 존재하지 않는 책제목으로 독후감 요청
 <img width="593" height="514" alt="독후감" src="https://github.com/user-attachments/assets/88fe921b-ec0d-47fa-b0c0-c513c596c8b3" />
 
