@@ -1,6 +1,11 @@
 # 실습 1: Gemini 기본 + 웹 검색
 
 ## 기본대화 
+
+<img width="717" height="270" alt="1" src="https://github.com/user-attachments/assets/5a5d9a03-b19c-400f-a3f3-fb12f6bc29a2" />
+<img width="719" height="573" alt="2" src="https://github.com/user-attachments/assets/d63e3abc-7a52-4682-8270-5464078f5c69" />
+<img width="705" height="650" alt="3" src="https://github.com/user-attachments/assets/61307af0-2711-416e-874f-c0b53c19f15a" />
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
@@ -13,9 +18,6 @@
 </body></html><!--EndFragment-->
 </body>
 </html>
-<img width="717" height="270" alt="1" src="https://github.com/user-attachments/assets/5a5d9a03-b19c-400f-a3f3-fb12f6bc29a2" />
-<img width="719" height="573" alt="2" src="https://github.com/user-attachments/assets/d63e3abc-7a52-4682-8270-5464078f5c69" />
-<img width="705" height="650" alt="3" src="https://github.com/user-attachments/assets/61307af0-2711-416e-874f-c0b53c19f15a" />
 
 ## 실시간 웹 검색 
 
