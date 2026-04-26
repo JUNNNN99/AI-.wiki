@@ -89,14 +89,7 @@
 
 ## 이미지 업로드 분석
 
-### 첫번째 이미지
-<img width="510" height="340" alt="tc00240029182" src="https://github.com/user-attachments/assets/5ea5c715-eb70-4e64-a32d-f2983e83041e" />
-### 두번째 이미지
-<img width="6000" height="3376" alt="6  길거리 고양이" src="https://github.com/user-attachments/assets/b0f29e55-c643-4ba3-b7c0-a958b583fd7b" />
-### 세번째 이미지
-<img width="4080" height="3060" alt="케이크 사진" src="https://github.com/user-attachments/assets/1a7fae94-9b93-4c3c-b120-5545f8e21c22" />
-
-요청하신 3장의 이미지에 대한 분석 내용입니다. 기호 없이 깔끔하게 정리해 드립니다.
+<img width="1366" height="318" alt="1대지 1-100" src="https://github.com/user-attachments/assets/3772b8b5-3cf2-4407-80eb-a4f71cc009be" />
 
 **첫 번째 이미지: 전통 건축물과 가을 풍경**
 * **주요 피사체**: 화려하고 정교한 단청이 칠해진 한국 전통 목조건물(사찰 또는 한옥)의 처마와 기와 지붕입니다. 처마 끝에는 서양식 느낌이 살짝 가미된 고풍스러운 작은 등불이 매달려 있어 동서양의 조화로운 분위기를 연출합니다.
