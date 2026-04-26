@@ -67,6 +67,8 @@
 ## 질문3: 현재 서울 날씨와 이번 주 날씨 전망을 알려주세요
 ## 답변:
 <img width="613" height="407" alt="4" src="https://github.com/user-attachments/assets/3e48f145-a9b3-4e94-a18a-d0d3e88a50e5" />
+
+
 현재 Seoul 날씨
 
 기온: 16°C
