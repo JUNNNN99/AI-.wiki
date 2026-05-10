@@ -45,7 +45,7 @@
 ## 이미지 생성
 참조 이미지 스타일, 박스안에 들어가있는 고양이
 
-(<img width="2354" height="1824" alt="Firefly_Gemini Flash_참조이미지 스타일, 상자안에 들어가있는 고양이 614807" src="https://github.com/user-attachments/assets/f26f1ef5-8a42-404a-b6bb-61e548b7e086" />)
+(img width="2354" height="1824" alt="Firefly_Gemini Flash_참조이미지 스타일, 상자안에 들어가있는 고양이 614807" src="https://github.com/user-attachments/assets/f26f1ef5-8a42-404a-b6bb-61e548b7e086" /)
 
 ## Generative Fill
 [ 원본 이미지 ]
