@@ -1,38 +1,38 @@
 # [ 실습 1 ] Bing Image Creator
-[모델] GPT-4o
+## [모델] GPT-4o
 
 ## 기본 이미지 생성
 고양이
 
-<img width="1024" height="1024" alt="_5cceeffb-e245-4ad4-9c6b-095ccc24c1ab" src="https://github.com/user-attachments/assets/cb81b978-fc73-40e8-8e19-e54877adb4a2" />
+<img width="500" height="500" alt="_5cceeffb-e245-4ad4-9c6b-095ccc24c1ab" src="https://github.com/user-attachments/assets/cb81b978-fc73-40e8-8e19-e54877adb4a2" />
 
 ## 고양이 [ 상세 ]
 햇살 비치는 창가에 앉아 있는 귀여운 고양이, 수채화 스타일
 
-<img width="1024" height="1024" alt="_f74b2494-4732-4a7f-b7fa-2f894d3d2057" src="https://github.com/user-attachments/assets/31065a15-8f83-48cc-b8b0-6041f83bff76" />
+<img width="500" height="500" alt="_f74b2494-4732-4a7f-b7fa-2f894d3d2057" src="https://github.com/user-attachments/assets/31065a15-8f83-48cc-b8b0-6041f83bff76" />
 
 ## 강아지 [ 창의적 ]
 우주복을 입고 달 위를 걷느 강아지, 사실적 스타일
 
-<img width="1024" height="1024" alt="_3c4eff3c-55ec-4cfc-86da-29194887b861" src="https://github.com/user-attachments/assets/dee82ff4-a8a1-4230-9008-8d40fac39701" />
+<img width="500" height="500" alt="_3c4eff3c-55ec-4cfc-86da-29194887b861" src="https://github.com/user-attachments/assets/dee82ff4-a8a1-4230-9008-8d40fac39701" />
 
 ## 파리 에펠탑 [ 스타일 지정 ]
 
 1. 유화 스타일
 
-<img width="1024" height="1024" alt="_c2f365e5-64d2-4213-89e6-c8816164437f" src="https://github.com/user-attachments/assets/ba0ff8d8-49d7-4ee4-a529-644656029c62" />
+<img width="500" height="500" alt="_c2f365e5-64d2-4213-89e6-c8816164437f" src="https://github.com/user-attachments/assets/ba0ff8d8-49d7-4ee4-a529-644656029c62" />
 
 2. 미니멀 일러스트
 
-<img width="1024" height="1024" alt="_2e9a522b-2fb7-4588-996b-c29824681b07" src="https://github.com/user-attachments/assets/24dc77bf-14e8-48e8-8403-6e6a82db9317" />
+<img width="500" height="500" alt="_2e9a522b-2fb7-4588-996b-c29824681b07" src="https://github.com/user-attachments/assets/24dc77bf-14e8-48e8-8403-6e6a82db9317" />
 
 3. 사이버 펑크 스타일
 
-<img width="1024" height="1024" alt="_f2a886f9-e413-41ad-a2d1-27f22450afae" src="https://github.com/user-attachments/assets/b4b30d17-2959-4437-9d81-f5a63cef4e53" />
+<img width="500" height="500" alt="_f2a886f9-e413-41ad-a2d1-27f22450afae" src="https://github.com/user-attachments/assets/b4b30d17-2959-4437-9d81-f5a63cef4e53" />
 
 4. 지브리 애니메이션 스타일
 
-<img width="1024" height="1024" alt="_a28181a1-c14d-4809-821c-68a06f17cdef" src="https://github.com/user-attachments/assets/0d37aea5-d571-465a-ad4e-cfc5d3ed47ea" />
+<img width="500" height="1024" alt="_a28181a1-c14d-4809-821c-68a06f17cdef" src="https://github.com/user-attachments/assets/0d37aea5-d571-465a-ad4e-cfc5d3ed47ea" />
 
 
 # [ 실습 2 ] Adobe Firefly
