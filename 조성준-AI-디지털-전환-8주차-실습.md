@@ -39,17 +39,21 @@
 
 ## 참조 이미지
 빈센트 반 고흐(Vincent van Gogh) - 론강의 별이 빛나는 밤 (Starry Night Over the Rhône)
+
 <img width="600" height="465" alt="1127_2438_4326" src="https://github.com/user-attachments/assets/e5ab0ff4-458a-4bf3-a02d-75a96a74725c" />
 
 ## 이미지 생성
 참조 이미지 스타일, 박스안에 들어가있는 고양이
+
 <img width="2354" height="1824" alt="Firefly_Gemini Flash_참조이미지 스타일, 상자안에 들어가있는 고양이 614807" src="https://github.com/user-attachments/assets/f26f1ef5-8a42-404a-b6bb-61e548b7e086" />
 
 ## Generative Fill
 [ 원본 이미지 ]
+
 <img width="780" height="1044" alt="article_202109_25" src="https://github.com/user-attachments/assets/5f464981-4f79-44e4-bbb8-1aebea9bd5d7" />
 
 [ AI 수정이미지 ]
+
 <img width="896" height="1199" alt="2127d499-0ab9-4b2c-abf0-a2cefd056154" src="https://github.com/user-attachments/assets/b49f2140-2e1d-4fcf-a2f5-e8dbc00958c6" />
 
 ## Text Effects
