@@ -128,5 +128,5 @@
 ## 소셜 미디어 콘텐츠 - 인스타그램 / 유튜브 썸네일
 제목: 양자역학으로 보는 물의 비밀 - 물컵이 가운데 있고 양옆에 양자역학을 표현할 수 있는 이미지와 텍스트로 구성
 
-<img width="550" height="400" alt="Firefly_유튜브 썸네일 제작  과학유튜브  유튜브 제목 - 양자역학으로 보는 물의 비밀, 물컵이 가운데에 있고 양자역학 이미지와 텍스트로 꾸미기  701544" src="https://github.com/user-attachments/assets/4f1a5ae6-ac4f-4597-aefb-c5847fea40e8" />
+<img width="550" height="350" alt="Firefly_유튜브 썸네일 제작  과학유튜브  유튜브 제목 - 양자역학으로 보는 물의 비밀, 물컵이 가운데에 있고 양자역학 이미지와 텍스트로 꾸미기  701544" src="https://github.com/user-attachments/assets/4f1a5ae6-ac4f-4597-aefb-c5847fea40e8" />
 
