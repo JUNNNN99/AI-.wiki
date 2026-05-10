@@ -59,3 +59,24 @@
 ## Text Effects
 알파벳 A에 불이 활활 타오르는 이미지 효과 적용
 <img width="896" height="1200" alt="Firefly_알파벳 A가 활활 타오르는 불 효과 적용 701544" src="https://github.com/user-attachments/assets/431b04e0-b3b3-4304-b681-47cf2e81449c" />
+
+# [ 실습 3 ] 프롬프트 심화 실습
+
+## 가상의 캐릭터 생성
+토끼 캐릭터 생성. 분홍색 털을 가지고 있음, 검정색의 가로로 얇은 졸린눈, X자 모양 귀여운 입, 흰색 복슬복슬한 넥타이를 매고있음, 배경은 도서관이고 책을 읽다 앉아서 꾸벅꾸벅 조는 모습, 캐릭터 색은 5도 이내로 채색, 간결한 채색과 깔끔한 선, 2d캐릭터
+
+<img width="500" height="500" alt="Firefly_Gemini Flash_토끼 캐릭터 생성  분홍색 털을 가지고 있음, 검정색의 가로로 얇은 졸린눈, X자 모양 귀여운 입, 흰색 복슬복슬한 넥타이를 매고있음, 배경은 도서관이고 701544" src="https://github.com/user-attachments/assets/b7b84fc5-65cd-4b60-9ac5-062ff2365454" />
+
+## 풍경 이미지
+빨간 등대가 보이는 이미지 / 밝게, 사실적으로
+
+<img width="600" height="600" alt="Firefly_풍경 이미지  멀리있는 빨간 등대가 하나가 보이는 이미지- 밝게, 사실적으로 430008" src="https://github.com/user-attachments/assets/e7dfd63b-1921-415e-976f-6efbc318022f" />
+
+## 제품 / 로고 디자인
+노란색과 검정색이 메인 컬러인 헬스텀블러 브랜드 제품이미지 생성. 강력한 에너지를 모티브로한 제품. 헬스브랜드에 맞는 스테인리스(스틸) 재질.
+
+<img width="600" height="600" alt="Firefly_노란색과 검정색이 메인 컬러인 헬스텀블러 브랜드 제품이미지 생성  강력한 에너지를 모티브로한 제품  헬스브랜드에 맞는 스테인리스(스틸) 재질   430008" src="https://github.com/user-attachments/assets/8973e4e1-380f-4066-9e3f-2980c74bf251" />
+
+
+
+
