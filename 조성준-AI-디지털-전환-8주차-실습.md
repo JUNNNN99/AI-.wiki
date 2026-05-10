@@ -32,7 +32,7 @@
 
 4. 지브리 애니메이션 스타일
 
-<img width="500" height="1024" alt="_a28181a1-c14d-4809-821c-68a06f17cdef" src="https://github.com/user-attachments/assets/0d37aea5-d571-465a-ad4e-cfc5d3ed47ea" />
+<img width="500" height="500" alt="_a28181a1-c14d-4809-821c-68a06f17cdef" src="https://github.com/user-attachments/assets/0d37aea5-d571-465a-ad4e-cfc5d3ed47ea" />
 
 
 # [ 실습 2 ] Adobe Firefly
