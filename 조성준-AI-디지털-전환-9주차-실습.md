@@ -123,10 +123,10 @@
 
 기하학적 그래픽 디자인. 흑백디자인, 손가락과 손가락이 서로를 손가락질하는 이미지. 배경은 선과 점으로 이루어져 있고 행성과 별이 펼쳐져 있는 이미지
 
-<img width="1254" height="1254" alt="Firefly_gpt-image_앨범커버제작  전체 이미지- 기하학적 그래픽 디자인  흑백디자인, 손가락과 손가락이 서로를 손가락질하는 이미지  배경은 선과 점으로 이루어져 있고 행성과 701544" src="https://github.com/user-attachments/assets/2a10b80d-ba96-4521-a8a1-c902b6d2d79b" />
+<img width="500" height="500" alt="Firefly_gpt-image_앨범커버제작  전체 이미지- 기하학적 그래픽 디자인  흑백디자인, 손가락과 손가락이 서로를 손가락질하는 이미지  배경은 선과 점으로 이루어져 있고 행성과 701544" src="https://github.com/user-attachments/assets/2a10b80d-ba96-4521-a8a1-c902b6d2d79b" />
 
 ## 소셜 미디어 콘텐츠 - 인스타그램 / 유튜브 썸네일
 제목: 양자역학으로 보는 물의 비밀 - 물컵이 가운데 있고 양옆에 양자역학을 표현할 수 있는 이미지와 텍스트로 구성
 
-<img width="1672" height="941" alt="Firefly_유튜브 썸네일 제작  과학유튜브  유튜브 제목 - 양자역학으로 보는 물의 비밀, 물컵이 가운데에 있고 양자역학 이미지와 텍스트로 꾸미기  701544" src="https://github.com/user-attachments/assets/4f1a5ae6-ac4f-4597-aefb-c5847fea40e8" />
+<img width="550" height="300" alt="Firefly_유튜브 썸네일 제작  과학유튜브  유튜브 제목 - 양자역학으로 보는 물의 비밀, 물컵이 가운데에 있고 양자역학 이미지와 텍스트로 꾸미기  701544" src="https://github.com/user-attachments/assets/4f1a5ae6-ac4f-4597-aefb-c5847fea40e8" />
 
