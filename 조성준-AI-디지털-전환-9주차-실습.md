@@ -74,6 +74,7 @@
 
 ## 제품 / 로고 디자인
 노란색과 검정색이 메인 컬러인 헬스텀블러 브랜드 제품이미지 생성. 강력한 에너지를 모티브로한 제품. 헬스브랜드에 맞는 스테인리스(스틸) 재질.
+<img width="700" height="700" alt="Firefly_노란색과 검정색이 메인 컬러인 헬스텀블러 브랜드 제품이미지 생성  강력한 에너지를 모티브로한 제품  헬스브랜드에 맞는 스테인리스(스틸) 재질   430008" src="https://github.com/user-attachments/assets/da06a909-c0d7-4e4f-9143-f3b676ce34b8" />
 
 
 # [ 실습 4 ] 종합 프로젝트 아이디어
@@ -81,7 +82,7 @@
 ## 브랜드 아이덴티티
 가상 브랜드 로고, 명함, 포스터 세트
 
-<img width="1500" height="1000" alt="Firefly_gpt-image_가상 브랜드 로고, 명함, 포스터 세트 이미지   제품 - 노란색과 검정색이 메인 컬러인 헬스텀블러 브랜드 제품이미지 생성  강력한 에너지를 모티브로한  701544" src="https://github.com/user-attachments/assets/4241dbb5-ae4e-43be-aee2-69b493a4132a" />
+<img width="750" height="500" alt="Firefly_gpt-image_가상 브랜드 로고, 명함, 포스터 세트 이미지   제품 - 노란색과 검정색이 메인 컬러인 헬스텀블러 브랜드 제품이미지 생성  강력한 에너지를 모티브로한  701544" src="https://github.com/user-attachments/assets/4241dbb5-ae4e-43be-aee2-69b493a4132a" />
 
 ## 스토리 일러스트
 
