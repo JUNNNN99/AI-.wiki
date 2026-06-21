@@ -18,6 +18,14 @@
 5. 개인 맞춤 설정: 가족 목소리 우선 인식, 알림 종류·진동 강도 커스터마이징
 6. 수화 학습 탭: 일상·긴급 상황 수화 단어를 카드 게임으로 재미있게 학습
 
+## 차별점
+
+단순 소리 감지를 넘어 "AI가 상황을 해석해서 설명해준다" 는 점이 핵심입니다. 사용자는 "무슨 소리가 났다"가 아니라 "왜 위험하고 어떻게 대응해야 하는지"까지 즉시 알 수 있습니다.
+
+## 기대 효과
+
+청각장애인의 일상 안전 사고를 예방하고, 소리 정보 접근성을 높여 보다 독립적인 생활을 지원합니다.
+
 ## 고급 기법 활용
 ### Role-playing 
 
@@ -38,11 +46,53 @@ White background, blue (#2563EB) accent, accessibility-focused design.
 Style: rounded cards, soft shadows, flat icons, consistent typography 
 with HearMe design system.
 
-## 차별점
+# 개선 사례1: 회원가입 화면 — 모바일 환경에 부적절한 스크롤바 렌더링문제 발견
 
-단순 소리 감지를 넘어 "AI가 상황을 해석해서 설명해준다" 는 점이 핵심입니다. 사용자는 "무슨 소리가 났다"가 아니라 "왜 위험하고 어떻게 대응해야 하는지"까지 즉시 알 수 있습니다.
+1차로 생성한 회원가입 화면을 검수한 결과, 모바일 앱 UI임에도 화면 우측에 데스크톱 웹사이트에서나 보이는 스크롤바 트랙(▌)이 그대로 렌더링되는 것을 확인함. 실제 모바일 환경에서는 스와이프 제스처로 스크롤하며 스크롤바가 화면에 상시 노출되지 않는 것이 일반적인 UX 패턴이므로, 이는 명백한 디자인 오류로 판단.
 
-## 기대 효과
+## [Before] 1차 프롬프트
 
-청각장애인의 일상 안전 사고를 예방하고, 소리 정보 접근성을 높여 보다 독립적인 생활을 지원합니다.
+\```
+Mobile app sign-up screen, iPhone mockup, portrait, consistent style with login screen.
+White background, blue (#2563EB) accent, accessibility-focused minimal UI.
+Top header: back arrow icon, title "회원가입".
+Form fields, each as rounded input card with icon:
+- "이름" 
+- "아이디" with real-time check icon...
+- "비밀번호" with strength indicator bar below...
+- "비밀번호 확인" with helper text...
+- "휴대폰 번호" with "인증번호 받기" button inline
+Checkbox group: "전체 동의", sub-items...
+Bottom: large rounded primary button, blue background, white text "가입 완료".
+Style: clear error/success color coding, rounded cards, soft shadows, 
+large readable text, consistent with login screen typography.
+\```
+
+## [After] 개선 프롬프트
+
+\```
+Mobile app sign-up screen, iPhone mockup, portrait, consistent style with login screen.
+
+IMPORTANT: No visible scrollbar track or scrollbar thumb anywhere on 
+screen — this is a native mobile app, content should appear to flow 
+naturally within the phone frame without any desktop-style scrollbar 
+UI element on the right edge. Do not render a vertical scroll bar.
+
+White background, blue (#2563EB) accent, accessibility-focused minimal UI.
+
+Form fields, each as rounded input card with icon:
+- "이름" 
+- "아이디" with real-time check icon...
+- "비밀번호" with strength indicator bar below...
+- "비밀번호 확인" with helper text...
+- "휴대폰 번호" with "인증번호 받기" button inline
+
+Checkbox group: "전체 동의", sub-items...
+
+Bottom: large rounded primary button, blue background, white text "가입 완료".
+
+Style: clear error/success color coding, rounded cards, soft shadows, 
+large readable text, consistent with login screen typography, 
+no scrollbar visible, content fits naturally as a mobile screen.
+\```
 
