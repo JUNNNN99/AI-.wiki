@@ -1,6 +1,10 @@
 # 앱이름: HearMe AI
 프로젝트 내용: 청각장애인을 위한 AI 기반 위험알림 & 간단한 교육 서비스 
 
+# PPT파일
+
+[HearMe.pdf](https://github.com/user-attachments/files/29174481/HearMe.pdf)
+
 ## 한 줄 소개
 
 주변 소리를 실시간으로 감지하고 위험 상황을 AI가 분석해 알려주는, 청각장애인을 위한 스마트 안전 도우미 앱
@@ -42,8 +46,3 @@ with HearMe design system.
 
 청각장애인의 일상 안전 사고를 예방하고, 소리 정보 접근성을 높여 보다 독립적인 생활을 지원합니다.
 
-# PPT파일
-
-[HearMe.pdf](https://github.com/user-attachments/files/29174481/HearMe.pdf)
-
-#
