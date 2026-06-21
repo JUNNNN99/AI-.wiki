@@ -3,7 +3,7 @@
 
 # PPT파일
 
-[[HearMe.pdf](https://github.com/user-attachments/files/29174716/HearMe.pdf)](https://github.com/user-attachments/files/29174716/HearMe.pdf)
+[HearMe.pdf](https://github.com/user-attachments/files/29175053/HearMe.pdf)
 
 ## 한 줄 소개
 
