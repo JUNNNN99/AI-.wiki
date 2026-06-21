@@ -18,22 +18,26 @@
 ### Role-playing 
 
 프롬프트에 역할 부여
+
 '''
 You are a senior UX/UI designer specializing in accessibility-first 
 healthcare-tech applications for people with disabilities. 
 Design with WCAG accessibility guidelines in mind
 '''
+
 ### 프롬프트 템플릿화 (시스템화)
 
 화면 프롬프트를 보면 다 같은 구조(배경색/스타일/스크롤바 금지 문구) 반복. "재사용 템플릿"으로 명시
+
 '''
 {화면 역할 + 목적 1문장}
 IMPORTANT: no visible scrollbar UI element, native mobile feel.
 White background, blue (#2563EB) accent, accessibility-focused design.
 {화면별 고유 콘텐츠}
 Style: rounded cards, soft shadows, flat icons, consistent typography 
-with SoundSense design system.
+with HearMe design system.
 '''
+
 ## 차별점
 
 단순 소리 감지를 넘어 "AI가 상황을 해석해서 설명해준다" 는 점이 핵심입니다. 사용자는 "무슨 소리가 났다"가 아니라 "왜 위험하고 어떻게 대응해야 하는지"까지 즉시 알 수 있습니다.
