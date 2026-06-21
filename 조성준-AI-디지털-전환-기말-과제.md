@@ -112,16 +112,20 @@ Style 섹션 마지막에도 동일 제약을 한 번 더 짧게 반복해 강�
 ## 결과: 템플릿화를 통한 재발 방지 시스템 구축
 이 문제가 회원가입 화면에만 국한된 게 아니라, 콘텐츠가 긴 모든 화면(설정, 기록 대시보드 등)에서 동일하게 발생할 수 있는 구조적 문제라고 판단. 이에 따라 해당 제약조건을 모든 화면 프롬프트의 공통 템플릿 헤더로 고정하여 적용:
 
-### [공통 템플릿 헤더 — 9개 화면 전체 적용]
+## [Figma AI 공통 템플릿 헤더 — 9개 화면 전체 적용]
 
+```
 {화면 역할 및 목적 1문장}
 
 IMPORTANT: No visible scrollbar UI element, native mobile feel only.
 White background, blue (#2563EB) accent, accessibility-focused design.
-
+```
+```
 {화면별 고유 콘텐츠}
 
 Style: rounded cards, soft shadows, flat icons, consistent typography 
 with SoundSense design system, no scrollbar visible.
+```
+
 이를 통해 매번 같은 오류를 개별적으로 수정하는 비효율을 없애고, 9개 화면 전체에서 디자인 일관성과 플랫폼 적합성을 동시에 시스템적으로 보장함.
 
