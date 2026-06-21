@@ -52,7 +52,7 @@ with HearMe design system.
 
 ## [Before] 1차 프롬프트
 
-\```
+```
 Mobile app sign-up screen, iPhone mockup, portrait, consistent style with login screen.
 White background, blue (#2563EB) accent, accessibility-focused minimal UI.
 Top header: back arrow icon, title "회원가입".
@@ -66,11 +66,11 @@ Checkbox group: "전체 동의", sub-items...
 Bottom: large rounded primary button, blue background, white text "가입 완료".
 Style: clear error/success color coding, rounded cards, soft shadows, 
 large readable text, consistent with login screen typography.
-\```
+```
 
 ## [After] 개선 프롬프트
 
-\```
+```
 Mobile app sign-up screen, iPhone mockup, portrait, consistent style with login screen.
 
 IMPORTANT: No visible scrollbar track or scrollbar thumb anywhere on 
@@ -94,5 +94,34 @@ Bottom: large rounded primary button, blue background, white text "가입 완료
 Style: clear error/success color coding, rounded cards, soft shadows, 
 large readable text, consistent with login screen typography, 
 no scrollbar visible, content fits naturally as a mobile screen.
-\```
+```
+
+## 변경 포인트
+
+프롬프트 최상단에 IMPORTANT: 키워드로 강조된 명시적 제약조건 추가
+"있어야 할 것"이 아닌 "있으면 안 되는 것"을 구체적으로 지정(negative constraint) — 단순히 "모바일 느낌으로"라는 추상적 지시가 아니라, "scrollbar track", "scrollbar thumb", "desktop-style" 등 구체적 UI 요소명을 직접 거론하여 모델이 회피해야 할 대상을 명확히 함
+Style 섹션 마지막에도 동일 제약을 한 번 더 짧게 반복해 강조(prompt reinforcement)
+
+
+## 2차 결과물
+
+스크롤바 없이 콘텐츠가 모바일 네이티브 앱처럼 자연스럽게 배치됨
+이후 동일 문제가 재발하지 않음을 확인
+
+
+## 결과: 템플릿화를 통한 재발 방지 시스템 구축
+이 문제가 회원가입 화면에만 국한된 게 아니라, 콘텐츠가 긴 모든 화면(설정, 기록 대시보드 등)에서 동일하게 발생할 수 있는 구조적 문제라고 판단. 이에 따라 해당 제약조건을 모든 화면 프롬프트의 공통 템플릿 헤더로 고정하여 적용:
+
+### [공통 템플릿 헤더 — 9개 화면 전체 적용]
+
+{화면 역할 및 목적 1문장}
+
+IMPORTANT: No visible scrollbar UI element, native mobile feel only.
+White background, blue (#2563EB) accent, accessibility-focused design.
+
+{화면별 고유 콘텐츠}
+
+Style: rounded cards, soft shadows, flat icons, consistent typography 
+with SoundSense design system, no scrollbar visible.
+이를 통해 매번 같은 오류를 개별적으로 수정하는 비효율을 없애고, 9개 화면 전체에서 디자인 일관성과 플랫폼 적합성을 동시에 시스템적으로 보장함.
 
