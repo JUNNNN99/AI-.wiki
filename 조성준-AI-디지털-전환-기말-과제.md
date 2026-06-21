@@ -19,24 +19,20 @@
 
 프롬프트에 역할 부여
 
-'''
 You are a senior UX/UI designer specializing in accessibility-first 
 healthcare-tech applications for people with disabilities. 
 Design with WCAG accessibility guidelines in mind
-'''
 
 ### 프롬프트 템플릿화 (시스템화)
 
 화면 프롬프트를 보면 다 같은 구조(배경색/스타일/스크롤바 금지 문구) 반복. "재사용 템플릿"으로 명시
 
-'''
 {화면 역할 + 목적 1문장}
 IMPORTANT: no visible scrollbar UI element, native mobile feel.
 White background, blue (#2563EB) accent, accessibility-focused design.
 {화면별 고유 콘텐츠}
 Style: rounded cards, soft shadows, flat icons, consistent typography 
 with HearMe design system.
-'''
 
 ## 차별점
 
