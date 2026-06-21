@@ -5,6 +5,10 @@
 
 [HearMe.pdf](https://github.com/user-attachments/files/29175053/HearMe.pdf)
 
+# 영상
+
+https://github.com/user-attachments/assets/3e8b166f-a9df-40ce-a3f7-9dad0202a4eb
+
 ## 한 줄 소개
 
 주변 소리를 실시간으로 감지하고 위험 상황을 AI가 분석해 알려주는, 청각장애인을 위한 스마트 안전 도우미 앱
