@@ -7,7 +7,8 @@
 
 # 영상
 
-https://github.com/user-attachments/assets/3e8b166f-a9df-40ce-a3f7-9dad0202a4eb
+https://github.com/user-attachments/assets/0613999b-cb31-4d36-b59d-3a8e8d37e0b1
+
 
 ## 한 줄 소개
 
